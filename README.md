@@ -1,1 +1,1 @@
-![Haylee Built It](./banner.png.png)
+![Haylee Built It](./haylee-built-it-banner.png)
